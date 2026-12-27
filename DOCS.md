@@ -50,6 +50,9 @@ None.
 ## Discord log
 Channel `darts` (`set rsg_webhook_darts`). Event: `result`. Switches: `Config.LogResults`, `Config.LogMinimum`.
 
+## 1.0.1: clean-up
+Less work for every frame while aiming. Nothing else changes.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store

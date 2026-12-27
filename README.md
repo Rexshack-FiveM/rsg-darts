@@ -33,6 +33,9 @@ One player can test aiming, scoring and the boards with **Practice alone**. Bets
 ## Discord log
 Channel `darts`: `set rsg_webhook_darts "https://discord.com/api/webhooks/..."` in server.cfg (or the default `set rsg_webhook`). Logged: results of games with a bet of $100 or more (`Config.LogResults`, `Config.LogMinimum`).
 
+## 1.0.1: clean-up
+Less work for every frame while aiming. Nothing else changes.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store

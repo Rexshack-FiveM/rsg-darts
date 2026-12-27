@@ -1,5 +1,6 @@
 -- Throwing: walk to the line, look at the board, aim and throw. Only where the player aims goes to the server.
 local ANIM = 'mini@darts'
+local FREE = { 199, 200, 245, 249 } -- pause menu, chat and push to talk
 local cam, running = nil, false
 
 local function camera(i)
@@ -81,7 +82,7 @@ local function aimOne(seq)
         if not s or s.pause then return end
         local now, dt = GetGameTimer(), GetFrameTime()
         DisableAllControlActions(0)
-        for _, c in ipairs({ 199, 200, 245, 249 }) do EnableControlAction(0, c, true) end -- pause menu, chat and push to talk
+        for _, c in ipairs(FREE) do EnableControlAction(0, c, true) end
         HideHudAndRadarThisFrame()
         clearView(s.board)
         local away = busy()
